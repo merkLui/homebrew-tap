@@ -29,6 +29,8 @@ cask "dictatelocal" do
 
   zap trash: [
     "~/Library/Application Support/DictateLocal",
+    "~/Library/Application Support/FluidAudio/Models/cohere-transcribe-2.0-metal",
+    "~/Library/Application Support/FluidAudio/Models/cohere-transcribe-2.0-nano",
     "~/Library/Application Support/FluidAudio/Models/nemotron-labs-unified-asr",
     "~/Library/Application Support/FluidAudio/Models/parakeet-ultra",
     "~/Library/Preferences/com.luismerk.DictateLocal.plist",
