@@ -1,6 +1,6 @@
 cask "dictatelocal" do
-  version "0.3.1"
-  sha256 "657ecded80918367dd695105aa0341b0c8647a4ec6d3b7ad086a2bd03077198d"
+  version "0.3.2"
+  sha256 "d1647dc7819ed89e22772e057a91c5abc93c8b9f570026e6be90776ed15bf860"
 
   url "https://github.com/merkLui/DictateLocal/releases/download/v#{version}/DictateLocal-#{version}.dmg"
   name "DictateLocal"
